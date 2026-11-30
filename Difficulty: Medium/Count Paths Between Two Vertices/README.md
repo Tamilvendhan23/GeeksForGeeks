@@ -1,0 +1,14 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/possible-paths-between-2-vertices-1587115620/1">Count Paths Between Two Vertices</a></h2><h3>Difficulty Level : Difficulty: Medium</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p data-pm-slice="1 1 []"><span style="font-size: 14pt;">Given a Directed Acyclic Graph (DAG) with <strong>V </strong>vertices numbered from <strong>0</strong> to<strong> V - 1</strong>, represented by an adjacency list <strong>adj[][]</strong>, where adj[i] contains all vertices reachable from vertex i through a directed edge. </span></p><p data-pm-slice="1 1 []"><span style="font-size: 14pt;">You are also given two vertices <strong>u</strong> and <strong>v</strong>, count the total number of distinct paths from vertex u to vertex v. </span><span style="font-size: 14pt;">If no path exists between vertex u and vertex v, return 0.<br></span></p><p data-pm-slice="1 1 []"><span style="font-size: 14pt;"><strong>Note:</strong> Since the number of distinct paths can be very large, return modulo 10<sup>9</sup> + 7.</span></p><p><span style="font-size: 14pt;"><strong>Examples:</strong></span></p><pre><span style="font-size: 14pt;"><span style="font-size: 18.6667px;"><strong>Input: </strong>adj[][] = [[1, 2, 4], [3, 4], [4], [</span><span style="font-size: 14pt;">2], []]</span><span style="font-size: 14pt;">, u = 0, v = 4</span><strong style="font-size: 14pt;"><br></strong><strong style="font-size: 14pt;">Output:</strong><span style="font-size: 14pt;"> 4
+</span><strong style="font-size: 14pt;">Explanation</strong><span style="font-size: 14pt;">: 
+<img src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/701246/Web/Other/blobid0_1752143630.jpg" width="327" height="217"><br>There are 4 paths from 0 to 4.
+0 -&gt; 4
+0 -&gt; 1 -&gt; 4
+0 -&gt; 2 -&gt; 4
+0 -&gt; 1 -&gt; 3 -&gt; 2 -&gt; 4.
+</span></span></pre><pre><span style="font-size: 14pt;"><strong style="font-size: 14pt;">Input:</strong><span style="font-size: 14pt;"> </span><span style="font-size: 18.6667px;">adj[][] = [[1, 3], [2, 3], [3], []],<strong> </strong></span></span><span style="font-size: 14pt;">u = 0, v = 3<strong><br></strong><strong>Output:</strong> 3
+<strong>Explanation</strong>:
+<img src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/701246/Web/Other/blobid1_1752143671.jpg" width="307" height="204"></span><br><span style="font-size: 14pt;">There are 3 paths from 0 to 3.
+0 -&gt; 3
+0 -&gt; 1 -&gt; 3
+0 -&gt; 1 -&gt; 2 -&gt; 3.
+</span></pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>DFS</code>&nbsp;<code>Graph</code>&nbsp;
