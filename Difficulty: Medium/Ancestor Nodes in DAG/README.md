@@ -1,0 +1,12 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/ancestor-nodes-in-dag/1">Ancestor Nodes in DAG</a></h2><h3>Difficulty Level : Difficulty: Medium</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p class="MsoNormal"><span style="font-size: 14pt;">Given a Directed Acyclic Graph (DAG) with <strong>V</strong> vertices numbered from <strong>0</strong> to <strong>V - 1</strong>, represented as an adjacency list <strong>adj[][]</strong>, where adj[u] contains all vertices directly reachable from vertex u.</span></p><p class="MsoNormal"><span style="font-size: 14pt;">Return a 2D array containing all ancestors of each vertex, sorted in ascending order.</span></p><p class="MsoNormal"><span style="font-size: 14pt;">A vertex u is considered an ancestor of vertex v if there exists a directed path from u to v in the graph.</span></p><p><span style="font-size: 14pt;"><strong>Examples:</strong></span></p><pre><span style="font-size: 14pt;"><strong>Input: </strong></span><span style="font-size: 18.6667px;">adj[][] = [[4], [2], [], [], [1, 3]]</span><br><span style="font-size: 14pt;"><img src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/913724/Web/Other/blobid0_1761798400.jpg" width="283" height="202"></span><br><span style="font-size: 14pt;"><strong>Output: </strong>[[], [0, 4], [0, 1, 4], [0, 4], [0]]
+<strong>Explanation: <br></strong>There is no ancestor of 0.
+Ancestors of 1 are 0, 4.
+Ancestors of 2 are 0, 1, 4.
+Ancestors of 3 are 0, 4.
+Ancestors of 4 is 0.
+</span></pre><pre><span style="font-size: 14pt;"><strong>Input:</strong> adj[][] = [[1, 2], [2], [3], []]</span><br><span style="font-size: 14pt;"><img src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/913724/Web/Other/blobid0_1761801721.jpg" width="263" height="232"></span><br><span style="font-size: 14pt;"><strong>Output:</strong> [[], [0], [0, 1], [0, 1, 2]]
+<strong>Explanation:</strong>
+There is no ancestor of 0.
+Ancestors of 1 is 0.
+Ancestors of 2 are 0, 1.
+Ancestors of 3 are 0, 1, 2.</span></pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Graph</code>&nbsp;<code>DFS</code>&nbsp;<code>Topological Sort</code>&nbsp;<code>BFS</code>&nbsp;
